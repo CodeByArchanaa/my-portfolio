@@ -32,6 +32,6 @@ Education
 
 Contact
 
-- LinkedIn: Your LinkedIn Profile
+- LinkedIn:www.linkedin.com/in/archanaselvam02
 - GitHub: https://github.com/CodeByArchanaa
-- Email: Your Email Address
+- Email: archanaselvam07@gmail.com
